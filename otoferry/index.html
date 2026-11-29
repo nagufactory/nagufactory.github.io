@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OtoFerryは、iPhoneやiPadにつないだ外部オーディオ機器のステレオ音声をAirPlayで送るアプリです。必要な機器と基本の使い方を紹介します。">
+  <meta name="theme-color" content="#0a0e1a">
+  <title>OtoFerry | 外部オーディオをAirPlayへ</title>
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top">
+        <img src="./assets/app-icon.png" alt="" width="40" height="40">
+        <span>OtoFerry</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内の案内">
+        <a href="#features">機能</a>
+        <a href="#guide">使い方</a>
+        <a class="nav-requirements" href="#requirements">必要な機器</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="product-label">iPhone・iPad向けアプリ</p>
+        <h1 id="hero-title">外部オーディオの音を <span>AirPlayで聴く</span></h1>
+        <p class="hero-description">OtoFerryは、iPhoneやiPadにつないだ外部オーディオ機器のステレオ音声をAirPlay対応のスピーカーや受信機へ送るアプリです。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#guide">基本の使い方 <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#requirements">必要な機器を見る</a>
+        </div>
+      </div>
+      <figure class="hero-preview">
+        <div class="tablet-frame">
+          <img src="./assets/ipad-main.png" alt="iPadのOtoFerry。入力と送信先が横に並び、その下に左右の入力レベルが表示されています。" width="1440" height="1080" fetchpriority="high">
+        </div>
+        <figcaption>送信前の画面（iPad）</figcaption>
+      </figure>
+    </section>
+
+    <section class="shell page-section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">OtoFerryでできること</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true"><span class="icon-airplay"></span></span>
+          <h3>外部入力をAirPlayで聴く</h3>
+          <p>iPhoneやiPadにUSBでつないだオーディオインターフェースからステレオ音声を取り込み、選んだAirPlay受信機1台に送ります。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true"><span class="icon-level"></span></span>
+          <h3>左右の入力レベルを確認</h3>
+          <p>メーターで左右それぞれの入力レベルを確認できます。入力レベルは、つないだ機器で調整します。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true"><span class="icon-info">i</span></span>
+          <h3>送信の操作と接続の確認</h3>
+          <p>送信中はミュートや停止ができます。「接続情報」では入力機器、送信先、アプリが取得した音声形式を確認できます。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell page-section requirements-section" id="requirements" aria-labelledby="requirements-title">
+      <h2 id="requirements-title">用意するもの</h2>
+      <div class="requirements-panel">
+        <ul class="device-list" role="list">
+          <li>
+            <h3>オーディオインターフェース</h3>
+            <p>USBで接続でき、ステレオ2チャンネルの入力に対応した機器を用意します。ZOOM AMS-22で動作を確認しています。</p>
+          </li>
+          <li>
+            <h3>iPhoneまたはiPad</h3>
+            <p>iOS 18以降のiPhone、またはiPadOS 18以降のiPad</p>
+          </li>
+          <li>
+            <h3>AirPlay受信機</h3>
+            <p>AirPlay対応のスピーカーまたは受信機</p>
+          </li>
+        </ul>
+        <p class="setup-note">iPhoneやiPadと受信機は同じネットワークにつなぎます。必要なケーブルやアダプター、給電方法はオーディオインターフェースの説明書で確認してください。</p>
+      </div>
+    </section>
+
+    <section class="guide-section" id="guide" aria-labelledby="guide-title">
+      <div class="shell page-section guide-layout">
+        <div>
+          <h2 id="guide-title">基本の使い方</h2>
+          <ol class="steps" role="list">
+            <li>
+              <h3>入力機器を確認する</h3>
+              <p>外部オーディオ機器をつないでOtoFerryを開き、「入力機器を確認」をタップします。マイクへのアクセスを求められたら許可してください。入力候補が複数あるときは使う機器を選びます。</p>
+            </li>
+            <li>
+              <h3>送信を開始する</h3>
+              <p>画面左上の再生ボタン（「送信開始」）をタップします。</p>
+            </li>
+            <li>
+              <h3>AirPlayの送信先を選ぶ</h3>
+              <p>「送信先」のAirPlayボタンをタップして、受信機を1台選びます。「送信中」と表示されたら、入力レベルと受信機から出る音を確認します。</p>
+            </li>
+          </ol>
+        </div>
+        <figure class="guide-preview">
+          <img src="./assets/iphone-main.png" alt="iPhoneのOtoFerry。画面左上に再生ボタン、入力欄に「入力機器を確認」、送信先欄の右端にAirPlayボタンがあります。" width="515" height="1120" loading="lazy">
+          <figcaption>送信前の画面（iPhone）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell page-section help-section" id="help" aria-labelledby="help-title">
+      <h2 id="help-title">よくある質問</h2>
+      <details>
+        <summary>入力機器が見つからないときは？</summary>
+        <p>データ転送に対応したケーブルを使い、機器のデータ用端子と給電を確認してください。マイクへのアクセスを許可していない場合は、アプリに表示される「設定アプリを開く」から許可できます。</p>
+      </details>
+      <details>
+        <summary>音が出ないときは？</summary>
+        <p>「送信中」と表示されているか、入力レベルが動いているか、ミュートがオフかを確認してください。受信機が一覧に出ない場合は、iPhoneやiPadと受信機が同じネットワークにつながっているか確認してください。</p>
+      </details>
+      <details>
+        <summary>音が届くまでに時間がかかるのは？</summary>
+        <p>音が届くまでの時間は、接続した機器や音声経路によって変わります。停止やミュートの直後に、受信機に残った音が再生されることがあります。</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span class="publisher">NAGU Factory</span>
+      <a href="../privacy/otoferry/">OtoFerryのプライバシーポリシー</a>
+    </div>
+  </footer>
+</body>
+</html>
