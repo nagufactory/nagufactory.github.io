@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OtoCruiseは、フォルダ内の動画や音楽を順に再生するアプリです。Apple、Android、Windowsでの基本操作と対応する再生元を紹介します。">
+  <meta name="theme-color" content="#0a0e1a">
+  <title>OtoCruise | 動画と音楽の連続再生プレーヤー</title>
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./platforms.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top">
+        <img src="./assets/app-icon.png" alt="" width="40" height="40">
+        <span>OtoCruise</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内の案内">
+        <a href="#features">機能</a>
+        <a href="#guide">使い方</a>
+        <a class="nav-platforms" href="#platforms">対応機器</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="product-name">OtoCruise <span>オトクルーズ</span></p>
+        <h1 id="hero-title">フォルダの動画と音楽を<span>続けて再生</span></h1>
+        <p class="hero-description">再生を始めるファイルを選ぶと、同じフォルダの次のファイルへ自動で進みます。アニメのオープニングとエンディングを作品ごとに続けて再生できます。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#guide">基本の使い方 <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#platforms">対応機器を見る</a>
+        </div>
+      </div>
+      <figure class="hero-preview">
+        <div class="player-art">
+          <div class="player-art-header" aria-hidden="true">
+            <span>Sample OP</span>
+            <div class="player-art-menu">
+              <span class="player-art-home"></span>
+              <span class="player-art-folder"></span>
+              <span class="player-art-info">i</span>
+            </div>
+          </div>
+          <div class="player-art-stage">
+            <img class="playback-art" src="./assets/playback-sample.jpg" alt="夕暮れの海を進む帆船" width="1440" height="810" fetchpriority="high">
+            <div class="player-art-controls" aria-hidden="true">
+              <span class="player-art-skip player-art-previous"></span>
+              <span class="player-art-seek"><span>10</span></span>
+              <span class="player-art-play"></span>
+              <span class="player-art-seek player-art-forward"><span>10</span></span>
+              <span class="player-art-skip"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption>再生画面のイメージ</figcaption>
+      </figure>
+    </section>
+
+    <section class="shell page-section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">OtoCruiseでできること</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon icon-queue" aria-hidden="true"><span></span></span>
+          <h3>同じフォルダを連続再生</h3>
+          <p>動画に加えて、MP3やFLACなどの音楽ファイルも連続再生できます。選んだファイルから順に進み、フォルダの最後で止まります。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon icon-order" aria-hidden="true">⇅</span>
+          <h3>OP・EDを作品ごとに並べる</h3>
+          <p>ファイル名をもとに、同じ作品のオープニング（OP）とエンディング（ED）をまとめます。</p>
+          <p class="order-example">作品名 OP <span>→</span> 作品名 ED <span>→</span> 作品名 OP2 <span>→</span> 作品名 ED2</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon icon-folder" aria-hidden="true"><span></span></span>
+          <h3>よく使うフォルダを登録</h3>
+          <p>登録したフォルダは、次回も保存済み一覧から開けます。機器に応じて、端末内やUSBストレージ、DLNA対応サーバから選べます。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide-section" id="guide" aria-labelledby="guide-title">
+      <div class="shell page-section guide-layout">
+        <div>
+          <h2 id="guide-title">基本の使い方</h2>
+          <ol class="steps" role="list">
+            <li>
+              <span class="step-number" aria-hidden="true">1</span>
+              <h3>フォルダを登録する</h3>
+              <p>ホームの「動画フォルダを選ぶ」から保存済み一覧を開き、初めて使うフォルダを「フォルダを追加」から登録します。Apple TVでは「DLNAサーバのフォルダを追加」を選びます。</p>
+            </li>
+            <li>
+              <span class="step-number" aria-hidden="true">2</span>
+              <h3>最初に再生するファイルを選ぶ</h3>
+              <p>保存済み一覧でフォルダを開き、再生を始める動画や音楽を選びます。</p>
+            </li>
+            <li>
+              <span class="step-number" aria-hidden="true">3</span>
+              <h3>再生画面で操作する</h3>
+              <p>再生・一時停止、前後のファイルへの移動、10秒の巻き戻し・早送りができます。「メディア情報」ではファイルの形式や音声出力を確認できます。</p>
+            </li>
+          </ol>
+        </div>
+        <figure class="guide-preview">
+          <img src="./assets/saved-folders-iphone.png" alt="iPhoneの保存済み一覧。DLNAフォルダが表示され、下部に追加ボタンがあります。" width="331" height="720" loading="lazy">
+          <figcaption>保存済みフォルダの画面例（iPhone）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell page-section platform-section" id="platforms" aria-labelledby="platform-title">
+      <h2 id="platform-title">対応機器とフォルダの選び方</h2>
+      <nav class="platform-nav" aria-label="プラットフォーム" data-platform-nav>
+        <a id="tab-apple" href="#apple">Apple</a>
+        <a id="tab-android" href="#android">Android</a>
+        <a id="tab-windows" href="#windows">Windows</a>
+      </nav>
+
+      <section class="platform-panel" id="apple" aria-labelledby="apple-title">
+        <h3 id="apple-title">Apple</h3>
+        <dl class="device-list">
+          <div><dt>iPhone・iPad</dt><dd>iOS・iPadOS 26.0以降</dd></div>
+          <div><dt>Mac</dt><dd>macOS 26.0以降</dd></div>
+          <div><dt>Apple TV</dt><dd>tvOS 26.0以降</dd></div>
+        </dl>
+        <ul class="platform-instructions">
+          <li>iPhone・iPadは「ファイル / 端末・外部ストレージ」、Macは「Mac / ローカル・外部ストレージ」からフォルダを選びます。iCloud Driveや外部ストレージは、機器のファイル選択画面に表示されるものを使えます。</li>
+          <li>Apple TVではDLNA対応サーバのフォルダを登録し、Siri Remoteで再生を操作します。iPhone・iPad・MacでもDLNAから再生できます。</li>
+          <li>iPhone・iPad・Macでは、再生画面のAirPlayボタンから対応機器に出力できます。</li>
+        </ul>
+      </section>
+
+      <section class="platform-panel" id="android" aria-labelledby="android-title">
+        <h3 id="android-title">Android</h3>
+        <dl class="device-list">
+          <div><dt>スマートフォン・タブレット</dt><dd>Android 14以降</dd></div>
+          <div><dt>Android TV</dt><dd>Android 14以降</dd></div>
+        </dl>
+        <ul class="platform-instructions">
+          <li>端末内のフォルダは、Androidのフォルダ選択画面で指定し、アクセスを許可します。</li>
+          <li>Android TVでUSBメモリーを使う場合は「USB / 外部ストレージを選ぶ」を押します。初回は設定で「すべてのファイルへのアクセス」を許可し、アプリに戻ってフォルダを登録します。</li>
+          <li>DLNA対応サーバを使う場合は「NAS / DLNAから選ぶ」からフォルダを登録します。Android TVではリモコンで再生を操作できます。</li>
+          <li>音楽ファイルの再生に限り、対応するUSB DACで<strong>Bit Perfect</strong>出力を利用できます。利用できる音声形式は、端末とUSB DACの組み合わせによって異なります。</li>
+        </ul>
+      </section>
+
+      <section class="platform-panel" id="windows" aria-labelledby="windows-title">
+        <h3 id="windows-title">Windows</h3>
+        <dl class="device-list">
+          <div><dt>PC（x64・ARM64）</dt><dd>Windows 10 バージョン1809以降・Windows 11</dd></div>
+        </dl>
+        <ul class="platform-instructions">
+          <li>「PC / ローカルフォルダ」または「USB / 外部ストレージ」からフォルダを選び、「このフォルダを登録」を押します。USBストレージは、Windowsがドライブとして認識するものを使えます。</li>
+          <li>DLNA対応サーバを使う場合は「NAS / DLNA」から公開フォルダを登録します。</li>
+          <li>映像をクリックすると再生と一時停止が切り替わります。<kbd>F11</kbd>で全画面表示を切り替え、<kbd>F1</kbd>でヘルプを開けます。</li>
+          <li>歯車ボタンの「音声出力設定」で「<strong>WASAPI 排他</strong>」または「<strong>ASIO</strong>」を選べます。ASIOを使うには、x64版と機器のASIOドライバーが必要です。</li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="shell page-section help-section" id="help" aria-labelledby="help-title">
+      <h2 id="help-title">再生元とファイル形式</h2>
+      <details>
+        <summary>NASの動画や音楽を再生するには</summary>
+        <p>NASはネットワークにつないで使うストレージです。NASなどのDLNA対応サーバと再生する機器を同じネットワークにつなぎ、サーバ側でフォルダを公開します。サーバが一覧に出ないときは、アプリの「アドレスを指定して接続」から接続できます。</p>
+      </details>
+      <details>
+        <summary>一覧に表示されるファイル形式</summary>
+        <p>対象の拡張子は <code>.mp4</code>、<wbr><code>.m4v</code>、<wbr><code>.mp3</code>、<wbr><code>.flac</code>、<wbr><code>.m4a</code>、<wbr><code>.aac</code>、<wbr><code>.wav</code>、<wbr><code>.ogg</code>、<wbr><code>.opus</code> です。同じ拡張子でも、動画や音声の形式によっては機器やOSで再生できないことがあります。</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span class="publisher">NAGU Factory</span>
+      <nav aria-label="プライバシーポリシー">
+        <a href="../privacy/otocruise-apple/">Apple版プライバシーポリシー</a>
+        <a href="../privacy/otocruise-windows/">Windows版プライバシーポリシー</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
