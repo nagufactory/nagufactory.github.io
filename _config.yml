@@ -1,2 +1,5 @@
+url: "https://nagufactory.github.io"
+baseurl: ""
+
 plugins:
   - jekyll-sitemap
