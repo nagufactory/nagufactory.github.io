@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OtoFerryの接続手順、入力機器が見つからないときや音が出ないときの確認方法、お問い合わせ窓口をご案内します。">
+  <meta name="theme-color" content="#f7faff">
+  <title>OtoFerry サポート | NAGU Factory</title>
+  <link rel="icon" type="image/png" href="../assets/app-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/app-icon.png" alt="" width="40" height="40">
+        <span>OtoFerry</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内の案内">
+        <a href="#send-audio">音を送る</a>
+        <a href="#input">トラブル対処</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <article class="shell page-section support-page" aria-labelledby="support-title">
+      <h1 id="support-title">OtoFerry サポート</h1>
+      <p>OtoFerryはiPhoneやiPadにつないだ外部オーディオ機器の音を、AirPlay対応の受信機へ送るアプリです。</p>
+
+      <section aria-labelledby="requirements-title">
+        <h2 id="requirements-title">用意するもの</h2>
+        <ul>
+          <li>iOS 18以降のiPhone、またはiPadOS 18以降のiPad</li>
+          <li>ステレオ2チャンネルの入力に対応したUSBまたは有線のオーディオ機器</li>
+          <li>AirPlay対応のスピーカーまたは受信機</li>
+        </ul>
+        <p>接続に必要なケーブルやアダプター、給電方法はオーディオ機器の説明書で確認してください。iPhoneやiPadと受信機は同じネットワークにつなぎます。</p>
+      </section>
+
+      <section id="send-audio" aria-labelledby="send-audio-title">
+        <h2 id="send-audio-title">音を送る</h2>
+        <ol>
+          <li>外部オーディオ機器をつなぎます。</li>
+          <li>OtoFerryを開き、「入力機器を確認」をタップします。マイクへのアクセスを求められたら許可してください。</li>
+          <li>入力候補が複数ある場合は、使う機器を選びます。</li>
+          <li>「送信開始」をタップします。</li>
+          <li>「送信先」カードのAirPlayボタンをタップし、受信機を1台選びます。</li>
+        </ol>
+      </section>
+
+      <section id="input" aria-labelledby="input-title">
+        <h2 id="input-title">入力機器が見つからない</h2>
+        <p>データ転送対応のケーブルを使い、機器のデータ用端子と給電を確認してください。「接続情報」の「検出した音声入力の候補」で、端末が認識した入力を確認できます。</p>
+        <p>マイクへのアクセスを許可していない場合は、アプリに表示される「設定アプリを開く」から許可を変更できます。モノラル入力は候補に表示されることがありますが、送信にはステレオ2チャンネルの入力が必要です。</p>
+      </section>
+
+      <section aria-labelledby="sound-title">
+        <h2 id="sound-title">音が出ない、音が遅れる</h2>
+        <p>「送信中」と表示されているか、入力レベルが動いているか、ミュートがオフかを確認してください。受信機が一覧に出ない場合は、端末と受信機のネットワーク接続を確認してください。</p>
+        <p>音が届くまでの時間は、接続した機器や音声経路によって変わります。停止やミュートの直後に、受信機に残った音が再生されることがあります。48 kHzは入力の希望値です。アプリが取得した形式は「接続情報」で確認できます。</p>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">お問い合わせ</h2>
+        <address><a href="mailto:nagu.factory7@gmail.com?subject=OtoFerry">nagu.factory7@gmail.com</a></address>
+        <p>問い合わせには、端末の機種名とOSのバージョン、OtoFerryのバージョン、入力機器、アダプター、AirPlay受信機の機種名を添えてください。「接続情報」の画像を添える場合は、機器のUIDや個人名が写らないようにしてください。</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span class="publisher">NAGU Factory</span>
+      <a href="../../privacy/otoferry/">OtoFerryのプライバシーポリシー</a>
+    </div>
+  </footer>
+</body>
+</html>
