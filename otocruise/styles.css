@@ -143,6 +143,15 @@ details[open] summary::after { transform: translateY(0.12rem) rotate(225deg); }
 summary:hover { color: var(--accent); }
 details p { padding: 0 0.35rem 1rem; max-width: 66rem; }
 
+.support-page { max-width: 48rem; }
+.support-page section { margin-block-start: 2rem; padding-block-start: 1.5rem; border-top: 1px solid var(--border); }
+.support-page h2 { font-size: clamp(1.3rem, 2.6vw, 1.75rem); }
+.support-page p, .support-page ol, .support-page address { margin-block: 0.75rem 0; }
+.support-page ol { padding-inline-start: 1.5em; }
+.support-page li + li { margin-block-start: 0.35rem; }
+.support-page address { font-style: normal; }
+.support-page a { color: var(--accent); overflow-wrap: anywhere; }
+
 .site-footer { border-top: 1px solid var(--border); color: var(--muted); background: var(--surface-tint); }
 .footer-inner, .site-footer nav { display: flex; flex-wrap: wrap; align-items: center; }
 .footer-inner { gap: 0.65rem 2rem; justify-content: space-between; padding-block: 1.4rem; }

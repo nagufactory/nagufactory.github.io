@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="iPhone・iPad・Mac版OtoCruiseの連続再生、NASやDLNAサーバへの接続、再生できないときの確認方法、お問い合わせ窓口をご案内します。">
+  <meta name="theme-color" content="#f7faff">
+  <title>OtoCruise サポート | NAGU Factory</title>
+  <link rel="icon" type="image/png" href="../assets/app-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/app-icon.png" alt="" width="40" height="40">
+        <span>OtoCruise</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内の案内">
+        <a href="#playback">使い方</a>
+        <a href="#troubleshooting">トラブル対処</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <article class="shell page-section support-page" aria-labelledby="support-title">
+      <h1 id="support-title">OtoCruiseのサポート</h1>
+      <p>iPhone・iPad・Mac版のサポートページです。</p>
+
+      <section id="playback" aria-labelledby="playback-title">
+        <h2 id="playback-title">フォルダ内の動画・音声を続けて再生する</h2>
+        <ol>
+          <li>ホームで「動画フォルダを選ぶ」を押します。</li>
+          <li>初めて開くフォルダは「フォルダを追加」から登録します。iPhone・iPadでは「ファイル / 端末・外部ストレージ」、Macでは「Mac / ローカル・外部ストレージ」を選びます。外部ストレージを使うときは、OSのファイル選択画面に表示される場所を選んでください。</li>
+          <li>保存済み一覧からフォルダを開き、再生を始めたいファイルを選びます。同じフォルダの最後のファイルまで順に再生します。子フォルダ内のファイルを再生するには、その子フォルダを開きます。</li>
+        </ol>
+        <p>登録を解除するには保存済み一覧のフォルダを長押しするか、右クリックします。登録を解除しても元のファイルは残ります。</p>
+      </section>
+
+      <section id="dlna" aria-labelledby="dlna-title">
+        <h2 id="dlna-title">NASやメディアサーバに接続する</h2>
+        <p>端末とDLNAサーバを同じネットワークにつなぎ、サーバ側で再生したいフォルダを公開してください。「フォルダを追加」→「NAS / DLNA」を開き、サーバのIPアドレスかホスト名を入力します。Mac版では自動検索からも選べます。再生したいフォルダを開いて「このフォルダを登録」を押します。</p>
+        <p>接続できないときは、サーバが起動しているか、フォルダが公開されているか、端末の設定でOtoCruiseのローカルネットワークへのアクセスが許可されているかを確認してください。サーバにポート番号の指定が必要な場合は、接続画面に入力します。</p>
+      </section>
+
+      <section id="troubleshooting" aria-labelledby="troubleshooting-title">
+        <h2 id="troubleshooting-title">ファイルが表示されない、または再生できない</h2>
+        <p>一覧の対象となる拡張子は <code>.mp4</code>、<wbr><code>.m4v</code>、<wbr><code>.mp3</code>、<wbr><code>.flac</code>、<wbr><code>.m4a</code>、<wbr><code>.aac</code>、<wbr><code>.wav</code>、<wbr><code>.ogg</code>、<wbr><code>.opus</code> です。DLNAの場合はサーバが返す形式情報も使います。拡張子が一覧の対象に含まれていても、ファイルのコーデックにOSや端末が対応していなければ再生できません。</p>
+        <p>動画や音声が再生できないときは、別のファイルを試し、端末上のファイルとDLNAサーバのファイルのどちらで起きるかをご確認ください。再生中のファイルの形式と音声出力は「メディア情報」で確認できます。</p>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">お問い合わせ</h2>
+        <address><a href="mailto:nagu.factory7@gmail.com?subject=OtoCruise">nagu.factory7@gmail.com</a></address>
+        <p>お問い合わせには端末の機種、OSとアプリのバージョン、ファイルの保存先、エラーメッセージ、発生までの手順をお書きください。ファイルそのものやネットワークの認証情報は送らず、まず状況をお知らせください。</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span class="publisher">NAGU Factory</span>
+      <nav aria-label="プライバシーポリシー">
+        <a href="../../privacy/otocruise-apple/">Apple版プライバシーポリシー</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
