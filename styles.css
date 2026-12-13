@@ -1,0 +1,57 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", sans-serif;
+  color: #192c47;
+  background: linear-gradient(120deg, #e3f5ff, #f7faff 50%, #efebff) fixed;
+  --accent: #096697;
+}
+body {
+  margin: 0 auto;
+  width: min(100% - 2rem, 64rem);
+  line-height: 1.8;
+}
+h1, h2, h3, p { margin: 0; }
+header { text-align: center; padding: clamp(2.5rem, 7vw, 5rem) 0; }
+h1 {
+  font-size: clamp(2.35rem, 6vw, 4rem);
+  letter-spacing: -.045em;
+  line-height: 1.2;
+}
+header p { margin: 1rem auto 0; text-wrap: balance; }
+p, footer { color: #465a75; }
+section { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+article {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background: white;
+  border: 1px solid #d7e3f0;
+  border-radius: 1.6rem;
+  box-shadow: 0 12px 36px #243d6a0b;
+}
+article:nth-child(2) { --accent: #5b459e; }
+img { border-radius: 23%; }
+h2 { margin-top: 1rem; font-size: 2rem; line-height: 1.35; letter-spacing: -.03em; }
+.devices { color: var(--accent); font-size: .875rem; font-weight: 600; }
+h3 { margin: 1.5rem 0 .5rem; font-size: 1.15rem; text-wrap: balance; }
+nav, footer { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.5rem; }
+article nav { margin-top: auto; padding-top: 2rem; }
+a { color: inherit; font-size: .9rem; font-weight: 650; text-underline-offset: .3em; }
+article a:first-child {
+  color: white;
+  background: var(--accent);
+  padding: .65rem 1.2rem;
+  border-radius: 2rem;
+  text-decoration: none;
+}
+span { margin-left: .5rem; }
+a:hover { color: var(--accent); }
+article a:first-child:hover { filter: brightness(.85); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+footer { justify-content: space-between; padding: 2.5rem 0; }
+@media (max-width: 49rem) {
+  body { max-width: 32rem; }
+  section { grid-template-columns: 1fr; }
+  footer { flex-direction: column-reverse; }
+  nav { gap: .8rem 1rem; justify-content: center; }
+  article nav { justify-content: flex-start; }
+}
