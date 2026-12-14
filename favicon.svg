@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>NAGU Factory — 音の帆</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1c2b61"/><stop offset="1" stop-color="#0c153b"/></linearGradient>
+    <linearGradient id="sea"><stop stop-color="#25efff"/><stop offset="1" stop-color="#78a0ff"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <g fill="none" stroke-width="6.5" stroke-linecap="round">
+    <path d="M13 35V32" stroke="#29ebfa"/>
+    <path d="M23 35V23" stroke="#4acbff"/>
+    <path d="M33 34V12" stroke="#a993ff"/>
+    <path d="M43 31V23" stroke="#ecadff"/>
+  </g>
+  <path d="M8 43Q27 47 56 34Q49 53 28 53Q14 53 8 43Z" fill="url(#sea)"/>
+</svg>
