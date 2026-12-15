@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="OtoFerryは、iPhoneやiPadにつないだ外部オーディオ機器のステレオ音声をAirPlayで送るアプリです。必要な機器と基本の使い方を紹介します。">
+  <meta name="description" content="OtoFerryは、iPhoneやiPadにUSBでつないだオーディオインターフェースのステレオ音声をAirPlayで送るアプリです。必要な機器と基本の使い方を紹介します。">
   <meta name="theme-color" content="#f7faff">
   <title>OtoFerry | 外部オーディオをAirPlayへ</title>
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
@@ -31,7 +31,7 @@
       <div class="hero-copy">
         <p class="product-name">OtoFerry <span>オトフェリー</span></p>
         <h1 id="hero-title">外部オーディオの音を <span>AirPlayで聴く</span></h1>
-        <p class="hero-description">OtoFerryは、iPhoneやiPadにつないだ外部オーディオ機器のステレオ音声をAirPlay対応のスピーカーや受信機へ送るアプリです。</p>
+        <p class="hero-description">OtoFerryは、iPhoneやiPadにUSBでつないだオーディオインターフェースのステレオ音声をAirPlay対応のスピーカーや受信機へ送るアプリです。</p>
         <a class="app-store-badge" href="https://apps.apple.com/jp/app/otoferry/id6843220247?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6843220247">
           <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp?releaseDate=1796860800" alt="App Storeでダウンロード" width="224" height="82">
         </a>
@@ -61,6 +61,16 @@
           <span class="feature-icon" aria-hidden="true"><span class="icon-info">i</span></span>
           <h3>送信の操作と接続の確認</h3>
           <p>送信中はミュートや停止ができます。「接続情報」では入力機器、送信先、アプリが取得した音声形式を確認できます。</p>
+        </article>
+        <article class="feature glow-feature">
+          <div>
+            <h3>サウンドグローで曲に合わせて色を変える</h3>
+            <p>「サウンドグロー」をオンにすると、対応機器で音楽に合わせて光の色が変わります。スイッチの下にある「カラーモード」で、送信中でも配色の決め方を切り替えられます。</p>
+            <p><strong>ミュージック</strong>では、最初の約5秒間の音をもとに配色を決めます。その後は10秒ごとに曲調を確認し、大きく変わると配色も変わります。</p>
+            <p><strong>ランダム</strong>では、送信開始時と、曲間の無音のあとに音が戻ったときに配色をランダムに選びます。</p>
+            <p>光の色や切り替わるタイミングは、HomePodなどの受信機によって異なります。</p>
+          </div>
+          <img src="./assets/sound-glow.png" alt="iPadでサウンドグローをオンにし、カラーモードに「ミュージック」を選んだ画面" width="2752" height="2064" loading="lazy">
         </article>
       </div>
     </section>
@@ -93,20 +103,20 @@
           <ol class="steps" role="list">
             <li>
               <h3>入力機器を確認する</h3>
-              <p>外部オーディオ機器をつないでOtoFerryを開き、「入力機器を確認」をタップします。マイクへのアクセスを求められたら許可してください。入力候補が複数あるときは使う機器を選びます。</p>
+              <p>オーディオインターフェースをUSBでつなぎ、OtoFerryを開きます。初回は「入力機器を確認」をタップして、マイクへのアクセスを許可してください。次回からはアプリを開くと入力機器を自動で検出します。</p>
             </li>
             <li>
               <h3>送信を開始する</h3>
-              <p>画面左上の再生ボタン（「送信開始」）をタップします。</p>
+              <p>候補が複数ある場合は「入力機器」で使う機器を選びます。画面左上の再生ボタン（「送信開始」）をタップします。</p>
             </li>
             <li>
               <h3>AirPlayの送信先を選ぶ</h3>
-              <p>「送信先」のAirPlayボタンをタップして、受信機を1台選びます。「送信中」と表示されたら、入力レベルと受信機から出る音を確認します。</p>
+              <p>「送信先を選択」をタップして、受信機を1台選びます。「送信中」と表示されたら、入力レベルと受信機から出る音を確認します。</p>
             </li>
           </ol>
         </div>
         <figure class="guide-preview">
-          <img src="./assets/iphone-main.png" alt="iPhoneのOtoFerry。画面左上に再生ボタン、入力欄に「入力機器を確認」、送信先欄の右端にAirPlayボタンがあります。" width="515" height="1120" loading="lazy">
+          <img src="./assets/iphone-main.png" alt="iPhoneのOtoFerry。画面左上に再生ボタン、入力欄に「入力機器を確認」、送信先欄の右端に「送信先を選択」ボタンがあります。" width="515" height="1120" loading="lazy">
           <figcaption>送信前の画面（iPhone）</figcaption>
         </figure>
       </div>

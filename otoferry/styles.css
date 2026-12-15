@@ -100,6 +100,16 @@ h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.48; }
   background: var(--surface);
   box-shadow: 0 0.45rem 1.4rem #253c660a;
 }
+.glow-feature {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+}
+.glow-feature img { width: 100%; border-radius: 0.6rem; }
+.glow-feature p + p { margin-block-start: 0.75rem; }
+.glow-feature strong { color: var(--accent); }
 .feature h3, .steps h3, .device-list h3 { margin-block-end: 0.4rem; }
 .feature p, .steps p, .device-list p, .setup-note, details p { color: var(--muted); font-size: 0.96rem; }
 
@@ -237,7 +247,7 @@ details p { max-width: 60rem; padding: 0 0.25rem 1rem; }
   .hero { padding-block: 2.6rem 3rem; }
   h1 { font-size: clamp(1.77rem, 7.65vw, 2.9rem); }
   .hero-description { margin-block-start: 0.95rem; }
-  .feature-grid, .device-list, .guide-layout { grid-template-columns: 1fr; }
+  .feature-grid, .glow-feature, .device-list, .guide-layout { grid-template-columns: 1fr; }
   .device-list li + li { padding: 0.75rem 0 0; border: 0; border-top: 1px solid var(--border); }
   .steps li { padding-inline-start: 3.15rem; }
 }
