@@ -37,8 +37,8 @@
           <a href="https://apps.apple.com/jp/app/otocruise/id6844787899?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6844787899">
             <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp?releaseDate=1796947200" alt="App Storeでダウンロード" width="224" height="82">
           </a>
-          <a href="https://apps.microsoft.com/detail/9nb406rdzgjk?referrer=appbadge&mode=full" target="_blank"  rel="noopener noreferrer">
-	          <img src="https://get.microsoft.com/images/ja%20dark.svg" width="200"/>
+          <a href="https://apps.microsoft.com/detail/9nb406rdzgjk?referrer=appbadge&amp;mode=full" target="_blank" rel="noopener noreferrer">
+            <img src="https://get.microsoft.com/images/ja%20dark.svg" alt="Microsoft Storeでダウンロード" width="200" height="55">
           </a>
         </div>
       </div>
@@ -53,7 +53,7 @@
             </div>
           </div>
           <div class="player-art-stage">
-            <img class="playback-art" src="./assets/playback-sample.jpg" alt="夕暮れの海を進む帆船" width="1440" height="810" fetchpriority="high">
+            <img class="playback-art" src="./assets/playback-app-store.jpg" alt="ヘッドホンを着けた人物と海沿いの橋を渡る列車" width="1672" height="941" fetchpriority="high">
             <div class="player-art-controls" aria-hidden="true">
               <span class="player-art-skip player-art-previous"></span>
               <span class="player-art-seek"><span>10</span></span>
@@ -98,7 +98,7 @@
             <li>
               <span class="step-number" aria-hidden="true">1</span>
               <h3>フォルダを登録する</h3>
-              <p>ホームで「動画フォルダを選ぶ」を押します。初めて使うフォルダは、保存済み一覧の「フォルダを追加」から登録します。Apple TVでは「DLNAサーバのフォルダを追加」を選びます。</p>
+              <p>ホームでApple版は「フォルダを選ぶ」、Android・Windows版は「動画フォルダを選ぶ」を押します。初めて使うフォルダは保存済み一覧の「フォルダを追加」から登録します。Apple TVでは「DLNAサーバのフォルダを追加」を選びます。</p>
             </li>
             <li>
               <span class="step-number" aria-hidden="true">2</span>
@@ -113,7 +113,7 @@
           </ol>
         </div>
         <figure class="guide-preview">
-          <img src="./assets/home-iphone.png" alt="iPhone版のホーム画面にある「動画フォルダを選ぶ」ボタン" width="368" height="800" loading="lazy">
+          <img src="./assets/home-iphone.png" alt="iPhone版のホーム画面にある「フォルダを選ぶ」ボタン" width="368" height="800" loading="lazy">
           <figcaption>iPhone版のホーム画面</figcaption>
         </figure>
       </div>
@@ -129,16 +129,17 @@
 
       <section class="platform-panel" id="apple" aria-labelledby="apple-title">
         <h3 id="apple-title">Apple</h3>
-        <p>App Storeで<strong>配信中</strong>です。</p>
+        <p>iPhone・iPad版はApp Storeで配信中です。</p>
         <dl class="device-list">
           <div><dt>iPhone・iPad</dt><dd>iOS・iPadOS 26.0以降</dd></div>
           <div><dt>Mac</dt><dd>macOS 26.0以降</dd></div>
           <div><dt>Apple TV</dt><dd>tvOS 26.0以降</dd></div>
         </dl>
         <ul class="platform-instructions">
-          <li>iPhone・iPadでは「ファイル / 端末・外部ストレージ」、Macでは「Mac / ローカル・外部ストレージ」を選びます。iCloud Driveや外部ストレージのフォルダも、ファイル選択画面に表示されていれば登録できます。</li>
-          <li>Apple TVの再生元はDLNA対応サーバです。フォルダを登録したら、Siri Remoteでファイルを選んで再生します。iPhone・iPad・MacでもDLNAから再生できます。</li>
+          <li>iPhone・iPadでは「ファイル / 端末・外部ストレージ」（開発版では「ファイルアプリ」）、Macでは「Mac / ローカル・外部ストレージ」を選びます。iCloud Driveや外部ストレージのフォルダも、ファイル選択画面に表示されていれば登録できます。</li>
+          <li>iPhone・iPad・MacではDLNAサーバのフォルダを登録して再生できます。iPhone・iPad版はバージョン1.0.1から、同じネットワーク上のサーバを自動で検索できます。Apple TVの再生元はDLNA対応サーバです。Siri Remoteでファイルを選んで再生します。</li>
           <li>AirPlayボタンから対応機器に出力できます。ボタンはiPhone・iPadでは再生画面の上部、Macでは再生コントロールの右端にあります。Macは全画面再生にも対応しています。</li>
+          <li>開発版では、サウンドグローに対応したHomePodの光の色が、動画の場面や曲のジャケットに合わせて変わります。動画と音楽のどちらでも、再生中の音声に合わせて色を変える「音声解析連動」を選べます。<a href="./support/#sound-glow">サウンドグローの設定方法</a></li>
         </ul>
       </section>
 
@@ -153,6 +154,7 @@
           <li>端末内のフォルダを登録するには「端末 / SAFのフォルダ」を選び、Androidのフォルダ選択画面でアクセスを許可します。</li>
           <li>Android TVでUSBメモリーを使う場合は「USB / 外部ストレージを選ぶ」を押します。初回は設定で「すべてのファイルへのアクセス」を許可してください。アプリに戻ったら対象のフォルダを開き、「このフォルダを登録」を押します。</li>
           <li>DLNA対応サーバのフォルダは「NAS / DLNAから選ぶ」から登録します。Android TVではリモコンでファイルを選び、再生を操作できます。</li>
+          <li>動画は映像の中央をタップすると再生と一時停止が切り替わります。映像の左側をダブルタップすると10秒戻り、右側では10秒進みます。</li>
           <li>対応するUSB DACではビットパーフェクト出力を利用できます。利用できる音声形式は端末とUSB DACの組み合わせによって異なります。</li>
         </ul>
       </section>

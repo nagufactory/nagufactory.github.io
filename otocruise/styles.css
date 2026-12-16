@@ -76,7 +76,7 @@ h1 span { display: block; color: var(--accent); }
 .player-art-folder::before { content: ""; position: absolute; top: -0.2rem; left: -1px; width: 0.39rem; height: 0.2rem; border: solid currentColor; border-width: 1px 1px 0; border-radius: 2px 2px 0 0; }
 .player-art-info { display: grid; place-items: center; width: 0.73rem; height: 0.73rem; border: 1px solid currentColor; border-radius: 50%; font: 650 0.53rem/1 system-ui, sans-serif; }
 .player-art-stage { position: relative; }
-.playback-art { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.playback-art { width: 100%; }
 .player-art-controls { position: absolute; inset: auto 0 0; display: flex; align-items: center; justify-content: center; gap: 0.85rem; min-height: 1.75rem; background: rgb(0 0 0 / 84%); }
 .player-art-play, .player-art-skip::before { width: 0.65rem; height: 0.7rem; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
 .player-art-skip { display: flex; align-items: center; }
@@ -147,8 +147,9 @@ details p { padding: 0 0.35rem 1rem; max-width: 66rem; }
 .support-page { max-width: 48rem; }
 .support-page section { margin-block-start: 2rem; padding-block-start: 1.5rem; border-top: 1px solid var(--border); }
 .support-page h2 { font-size: clamp(1.3rem, 2.6vw, 1.75rem); }
-.support-page p, .support-page ol, .support-page address { margin-block: 0.75rem 0; }
-.support-page ol { padding-inline-start: 1.5em; }
+.support-page h3 { margin-block-start: 1.5rem; }
+.support-page ul, .support-page p, .support-page ol, .support-page address { margin-block: 0.75rem 0; }
+.support-page ul, .support-page ol { padding-inline-start: 1.5em; }
 .support-page li + li { margin-block-start: 0.35rem; }
 .support-page address { font-style: normal; }
 .support-page a { color: var(--accent); overflow-wrap: anywhere; }
