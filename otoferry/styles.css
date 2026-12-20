@@ -74,8 +74,12 @@ main {
 h1 { font-size: clamp(2rem, 3.48vw, 3.5rem); font-weight: 780; line-height: 1.27; letter-spacing: -0.045em; }
 h1 span { display: block; color: var(--accent); }
 .hero-description { margin-block-start: 1.25rem; color: var(--muted); font-size: clamp(1rem, 1.32vw, 1.12rem); }
-.app-store-badge { display: inline-block; width: min(100%, 224px); margin-block-start: 1.35rem; vertical-align: top; }
-.app-store-badge img { width: 100%; aspect-ratio: 224 / 82; object-fit: contain; }
+.app-store-badge { display: inline-block; max-width: 100%; margin-block-start: 1.35rem; vertical-align: top; }
+.app-store-badge img { height: 48px; width: auto; object-fit: contain; }
+
+@media (max-width: 600px) {
+  .app-store-badge img { height: 42px; }
+}
 
 .tablet-frame {
   overflow: hidden;
