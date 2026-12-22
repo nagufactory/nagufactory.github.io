@@ -11,9 +11,13 @@ body {
 }
 h1, h2, h3, p { margin: 0; }
 header { text-align: center; padding: clamp(2rem, 4vw, 3.25rem) 0; }
-header img { display: block; margin: 0 auto .8rem; }
+h1 img { width: .88em; height: .88em; }
 h1 {
-  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .25em;
+  font-size: min(10vw, clamp(2.25rem, 5vw, 3.5rem));
   letter-spacing: -.045em;
   line-height: 1.2;
 }
