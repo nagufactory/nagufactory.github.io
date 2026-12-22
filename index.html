@@ -45,19 +45,26 @@
 <body>
   <main>
     <header>
+      <img src="./favicon.svg" width="68" height="68" alt="">
       <h1>NAGU Factory</h1>
-      <p>動画と音楽を、お気に入りの機器で楽しむためのアプリを開発しています。</p>
+      <p>お気に入りの機器で動画や音楽を楽しむためのアプリを開発しています。</p>
     </header>
     <section aria-label="アプリ一覧">
       <article>
         <img src="./otocruise/assets/app-icon.png" width="88" height="88" alt="">
         <h2>OtoCruise</h2>
-        <p class="devices">Apple・Windows・Android（配信準備中）</p>
+        <p class="devices">iPhone・iPad・Mac・Apple TV・Windows<br><span>Android版は配信準備中です。</span></p>
         <h3>フォルダの動画と音楽を続けて再生</h3>
-        <p>見たい動画や聴きたい曲を選ぶと、同じフォルダの最後まで順に再生します。アニメのオープニングとエンディングも作品ごとにまとめて楽しめます。</p>
+        <p>動画や曲を選ぶと、同じフォルダの最後まで順に再生します。アニメのOP・EDは作品ごとに自動で並びます。DLNA対応のNASに保存した動画や音楽も楽しめます。</p>
+        <ul aria-label="OtoCruiseの主な機能">
+          <li>連続再生</li>
+          <li>NAS・DLNA</li>
+          <li>高音質再生</li>
+          <li>サウンドグロー</li>
+        </ul>
         <nav aria-label="OtoCruise">
           <a href="./otocruise/">機能と使い方 <span aria-hidden="true">→</span></a>
-          <a href="./otocruise/support/">サポート</a>
+          <a href="./otocruise/support/">Apple版サポート</a>
         </nav>
       </article>
       <article>
@@ -65,13 +72,20 @@
         <h2>OtoFerry</h2>
         <p class="devices">iPhone・iPad</p>
         <h3>外部機器の音をAirPlayで聴く</h3>
-        <p>iPhoneやiPadにUSBでつないだオーディオインターフェースから、AirPlay対応のスピーカーや受信機へステレオ音声を送ります。</p>
+        <p>USBオーディオ機器や有線マイク、ライン入力からステレオ音声を取り込み、AirPlay対応のスピーカーや受信機に送ります。対応するHomePodでは音楽に合わせて光の色が変わります。</p>
+        <ul aria-label="OtoFerryの主な機能">
+          <li>AirPlay送信</li>
+          <li>ステレオ入力</li>
+          <li>入力レベル表示</li>
+          <li>サウンドグロー</li>
+        </ul>
         <nav aria-label="OtoFerry">
           <a href="./otoferry/">機能と使い方 <span aria-hidden="true">→</span></a>
           <a href="./otoferry/support/">サポート</a>
         </nav>
       </article>
     </section>
+    <p class="note">使える機能は端末や接続機器によって異なります。詳しくは各アプリの「機能と使い方」をご覧ください。</p>
   </main>
   <footer>
     <small>© NAGU Factory</small>

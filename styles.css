@@ -10,9 +10,10 @@ body {
   line-height: 1.8;
 }
 h1, h2, h3, p { margin: 0; }
-header { text-align: center; padding: clamp(2.5rem, 7vw, 5rem) 0; }
+header { text-align: center; padding: clamp(2rem, 4vw, 3.25rem) 0; }
+header img { display: block; margin: 0 auto .8rem; }
 h1 {
-  font-size: clamp(2.35rem, 6vw, 4rem);
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
   letter-spacing: -.045em;
   line-height: 1.2;
 }
@@ -34,7 +35,29 @@ h2 { margin-top: 1rem; font-size: 2rem; line-height: 1.35; letter-spacing: -.03e
 .devices { color: var(--accent); font-size: .875rem; font-weight: 600; }
 h3 { margin: 1.5rem 0 .5rem; font-size: 1.15rem; text-wrap: balance; }
 nav, footer { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.5rem; }
-article nav { margin-top: auto; padding-top: 2rem; }
+article nav { padding-top: 1.5rem; }
+.devices span { color: #465a75; font-weight: 500; }
+ul {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: .45rem;
+  list-style: none;
+  padding: 1.25rem 0 0;
+  margin: auto 0 0;
+}
+li {
+  background: #eaf6ff;
+  color: var(--accent);
+  font-size: .81rem;
+  font-weight: 600;
+  padding: .2rem .65rem;
+  border-radius: .5rem;
+}
+article:nth-child(2) li { background: #f2eeff; }
+.note { margin: 1.25rem auto 0; font-size: .875rem; text-align: center; text-wrap: balance; }
+@media (min-width: 49.01rem) {
+  .devices { min-height: 3.6em; }
+}
 a { color: inherit; font-size: .9rem; font-weight: 650; text-underline-offset: .3em; }
 article a:first-child {
   color: white;
@@ -43,7 +66,7 @@ article a:first-child {
   border-radius: 2rem;
   text-decoration: none;
 }
-span { margin-left: .5rem; }
+a span { margin-left: .5rem; }
 a:hover { color: var(--accent); }
 article a:first-child:hover { filter: brightness(.85); }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
@@ -51,7 +74,12 @@ footer { justify-content: space-between; padding: 2.5rem 0; }
 @media (max-width: 49rem) {
   body { max-width: 32rem; }
   section { grid-template-columns: 1fr; }
+  .note { text-align: left; }
   footer { flex-direction: column-reverse; }
   nav { gap: .8rem 1rem; justify-content: center; }
   article nav { justify-content: flex-start; }
+}
+@media (max-width: 23rem) {
+  article nav { flex-direction: column; align-items: flex-start; }
+  li { font-size: .75rem; padding-inline: .45rem; }
 }
