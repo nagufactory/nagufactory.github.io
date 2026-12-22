@@ -132,8 +132,7 @@ h3 { font-size: 1.08rem; line-height: 1.55; font-weight: 700; }
 .icon-folder span { position: relative; width: 19px; height: 13px; border: 1.5px solid currentColor; border-radius: 2px; }
 .icon-folder span::before { content: ""; position: absolute; inset: -5px auto auto -1.5px; width: 9px; height: 4px; border: 1.5px solid currentColor; border-bottom: 0; border-radius: 2px 2px 0 0; }
 .feature p + p { margin-block-start: 0.7rem; }
-.feature .order-example { color: var(--lavender); font-size: 0.81rem; font-weight: 650; }
-.order-example span { padding-inline: 0.08em; }
+.help-section .order-example { color: var(--lavender); font-weight: 650; }
 
 .guide-section { background: var(--surface-tint); border-block: 1px solid var(--border); }
 .guide-layout { display: grid; grid-template-columns: 1.16fr 0.84fr; align-items: center; gap: clamp(1.5rem, 5vw, 4.75rem); }
@@ -229,3 +228,11 @@ details p { padding: 0 0.35rem 1rem; max-width: 66rem; }
 .support-page details:first-of-type { margin-top: 1rem; }
 .support-page details ol { margin-bottom: 1rem; }
 .support-page details p { margin-top: 0; }
+
+.feature a, .platform-panel a, .product-support a { color: var(--accent); }
+.platform-panel h4 { margin: 1.4rem 0 0; }
+.product-support { border-top: 1px solid var(--border); }
+.product-support p { margin-top: 0.75rem; max-width: 48rem; }
+@media (min-width: 601px) and (max-width: 900px) {
+  .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
