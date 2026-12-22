@@ -255,3 +255,22 @@ details p { max-width: 60rem; padding: 0 0.25rem 1rem; }
   .device-list li + li { padding: 0.75rem 0 0; border: 0; border-top: 1px solid var(--border); }
   .steps li { padding-inline-start: 3.15rem; }
 }
+
+.feature a, .ferry-support a { color: var(--accent); }
+.ferry-support { border-top: 1px solid var(--border); }
+.ferry-support p { margin-top: 0.75rem; }
+.support-index {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+.support-index a { padding-block: 0.6rem; font-weight: 600; }
+.support-page details:first-of-type { margin-top: 1rem; }
+.support-page details p { margin-top: 0; }
+@media (min-width: 40.01rem) and (max-width: 54rem) {
+  .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
