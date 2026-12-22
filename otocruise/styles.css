@@ -214,3 +214,18 @@ details p { padding: 0 0.35rem 1rem; max-width: 66rem; }
   .platform-nav a { flex: 1 0 auto; min-width: 0; }
   .steps li { padding-inline-start: 3rem; }
 }
+
+.support-index {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+.support-index a { padding-block: 0.6rem; font-weight: 600; }
+.support-page h4 { margin: 1.25rem 0 0; }
+.support-page details:first-of-type { margin-top: 1rem; }
+.support-page details ol { margin-bottom: 1rem; }
+.support-page details p { margin-top: 0; }
