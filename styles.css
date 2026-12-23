@@ -63,7 +63,7 @@ article:nth-child(2) li { background: #f2eeff; }
   .devices { min-height: 3.6em; }
 }
 a { color: inherit; font-size: .9rem; font-weight: 650; text-underline-offset: .3em; }
-article a:first-child {
+article nav > a:first-child {
   color: white;
   background: var(--accent);
   padding: .65rem 1.2rem;
@@ -72,7 +72,7 @@ article a:first-child {
 }
 a span { margin-left: .5rem; }
 a:hover { color: var(--accent); }
-article a:first-child:hover { filter: brightness(.85); }
+article nav > a:first-child:hover { filter: brightness(.85); }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 footer { justify-content: space-between; padding: 2.5rem 0; }
 @media (max-width: 49rem) {
@@ -87,3 +87,5 @@ footer { justify-content: space-between; padding: 2.5rem 0; }
   article nav { flex-direction: column; align-items: flex-start; }
   li { font-size: .75rem; padding-inline: .45rem; }
 }
+
+.support-links { display: grid; gap: .45rem; }

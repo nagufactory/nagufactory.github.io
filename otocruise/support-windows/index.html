@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OtoCruise Windows版サポート | 再生操作・NAS接続・音声出力</title>
+  <meta name="description" content="OtoCruise Windows版の使い方。PC・USB・NASのフォルダ登録、キーボードやタッチでの操作、WASAPI 排他とASIOの設定、音が出ないときの対処方法をご案内します。">
+  <link rel="canonical" href="https://nagufactory.github.io/otocruise/support-windows/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="NAGU Factory">
+  <meta property="og:title" content="OtoCruise Windows版サポート | 再生操作・NAS接続・音声出力">
+  <meta property="og:description" content="OtoCruise Windows版の使い方。PC・USB・NASのフォルダ登録、キーボードやタッチでの操作、WASAPI 排他とASIOの設定、音が出ないときの対処方法をご案内します。">
+  <meta property="og:url" content="https://nagufactory.github.io/otocruise/support-windows/">
+  <meta property="og:image" content="https://nagufactory.github.io/og-otocruise.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OtoCruise｜フォルダ内の動画と音楽を連続再生">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "NAGU Factory",
+            "item": "https://nagufactory.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "OtoCruise",
+            "item": "https://nagufactory.github.io/otocruise/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Windows版サポート",
+            "item": "https://nagufactory.github.io/otocruise/support-windows/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/png" href="../assets/app-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/app-icon.png" alt="" width="40" height="40">
+        <span>OtoCruise</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内の案内">
+        <a href="#playback">使い方</a>
+        <a href="#audio">音声設定</a>
+        <a href="#troubleshooting">FAQ</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <article class="shell page-section support-page" aria-labelledby="support-title">
+      <h1 id="support-title">OtoCruise Windows版のサポート</h1>
+      <p>Windows 10 バージョン1809以降とWindows 11のPC（x64・ARM64）で使えます。アプリの「？」ボタンかF1で、オフラインでも読めるヘルプを別ウィンドウに開けます。</p>
+      <nav class="support-index" aria-label="目次">
+        <a href="#playback">フォルダ登録と連続再生</a>
+        <a href="#dlna">NASへの接続</a>
+        <a href="#controls">マウスとタッチ操作</a>
+        <a href="#keyboard">キーボード操作</a>
+        <a href="#audio">音声出力の設定</a>
+        <a href="#formats">対応ファイルと音声形式</a>
+        <a href="#troubleshooting">よくある質問</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+
+      <section id="playback" aria-labelledby="playback-title">
+        <h2 id="playback-title">フォルダを登録して続けて再生する</h2>
+        <ol>
+          <li>ホームで「フォルダを選ぶ」を押し、「フォルダを追加」を選びます。</li>
+          <li>PCやUSBストレージを使うときは「ドライブから選ぶ」を押します。NASを使うときは<a href="#dlna">「NAS / DLNA」から接続</a>してください。</li>
+          <li>目的のフォルダを開き、「このフォルダを登録」を押します。</li>
+          <li>保存済みの一覧から登録したフォルダを開き、最初に再生したい動画や曲を選びます。</li>
+        </ol>
+        <p>選んだファイルから同じフォルダの最後まで再生すると停止します。子フォルダの中のファイルを再生するには、その子フォルダを開いてください。</p>
+        <p>ファイルは基本的に名前順です。同じ作品名に続くOP・EDは「OP → ED → OP2 → ED2」の順に並びます。</p>
+        <h3 id="dlna">NASに接続する</h3>
+        <p>PCとNASを同じネットワークにつなぎ、NASのDLNA機能でフォルダを公開します。「フォルダを追加」で「NAS / DLNA」を選び、サーバーを開いてフォルダを登録してください。SMBだけで共有しているフォルダや、ログインが必要なNASには対応していません。</p>
+        <h3>保存済みフォルダを並べ替える・登録を解除する</h3>
+        <p>2件以上登録すると「並べ替え」が表示されます。押してからフォルダをドラッグするか、「上へ」「下へ」で移動します。順序は自動で保存されます。「完了」かEscで一覧に戻ります。</p>
+        <p>登録を解除するにはフォルダを選んでDeleteを押すか、右クリックまたは長押しして確認画面を開きます。登録を解除しても元のフォルダやファイルは残ります。</p>
+      </section>
+
+      <section id="controls" aria-labelledby="controls-title">
+        <h2 id="controls-title">再生画面の操作</h2>
+        <p>再生画面をクリックすると、再生と一時停止が切り替わります。動画の再生中にポインターを動かすと操作ボタンが現れ、動きを止めると約3秒で隠れます。</p>
+        <h3>タッチ操作</h3>
+        <ul>
+          <li>映像の中央（幅の40％）を1回タップすると、再生と一時停止が切り替わります。</li>
+          <li>左端から30％の範囲をダブルタップすると10秒戻り、右端から30％の範囲では10秒進みます。</li>
+          <li>左にスワイプすると次のファイルへ、右にスワイプすると前のファイルへ移動します。</li>
+        </ul>
+        <p>映像の周りの余白や、中央のダブルタップには反応しません。</p>
+        <h3 id="keyboard">キーボード操作</h3>
+        <p>再生画面にフォーカスがあるときに使えるキーです。一時停止中に前後のファイルへ移動すると、移動先でも一時停止したままになります。</p>
+        <dl class="shortcut-list">
+          <dt>Space / Enter</dt><dd>再生・一時停止</dd>
+          <dt>← / →</dt><dd>前のファイルへ / 次のファイルへ</dd>
+          <dt>↑ / ↓</dt><dd>10秒戻す / 10秒進める（Shift + ← / → でも操作できます）</dd>
+          <dt>O / Esc</dt><dd>ファイル一覧を開く</dd>
+          <dt>I</dt><dd>メディア情報を表示する</dd>
+          <dt>H</dt><dd>再生を終了してホームへ戻る</dd>
+          <dt>F11</dt><dd>全画面表示を切り替える</dd>
+          <dt>F1</dt><dd>ヘルプを開く</dd>
+        </dl>
+        <details>
+          <summary>ファイル一覧で使えるキー</summary>
+          <p>↑ / ↓ で項目を選び、Enterで開きます。← / → またはPage Up / Page Downでページ単位に移動します。BackspaceまたはAlt + ← で上の階層に戻り、F5で一覧を更新します。Escで選択をキャンセルします。</p>
+        </details>
+      </section>
+
+      <section id="audio" aria-labelledby="audio-title">
+        <h2 id="audio-title">音声出力の設定</h2>
+        <p>歯車ボタンから「音声出力設定」を開き、再生モードと出力先を選んで「保存」を押します。再生中に設定を変えると、同じ位置で一時停止します。再生ボタンを押して再開してください。</p>
+        <h3>標準</h3>
+        <p>Windowsの既定の機器から音を出します。出力形式はWindowsの共有ミキサーが管理します。</p>
+        <h3>WASAPI 排他</h3>
+        <p>Windowsの既定の機器か、一覧から選んだ機器を占有し、音源のサンプルレートを基準に出力します。再生中はほかのアプリで同じ機器を使えない場合があります。</p>
+        <h3>ASIO（x64版のみ）</h3>
+        <p>機器に対応するASIOドライバーをインストールし、「音声出力設定」でそのドライバーを選びます。先頭の2チャンネルからステレオPCMを出力します。ARM64版ではASIOを使えません。</p>
+        <h3 id="formats">対応ファイルと音声形式</h3>
+        <p>一覧に表示する拡張子は .mp4、.m4v、.mp3、.flac、.m4a、.aac、.wav、.ogg、.opus です。再生には映像や音声の形式に対応したデコーダーが必要です。</p>
+        <p>Iキーで「メディア情報」を開くと、ファイルの形式、設定した再生モード、実際の再生モード、出力先を確認できます。</p>
+        <details>
+          <summary>MP4動画で優先するPCM音声の条件</summary>
+          <p>WASAPI 排他とASIOでは、フラグメント化されていないMP4内の固定サンプルサイズの整数PCM（ipcm）を優先します。対象はモノラルまたはステレオの16・24・32ビット音声です。</p>
+        </details>
+      </section>
+
+      <section id="troubleshooting" aria-labelledby="trouble-title">
+        <h2 id="trouble-title">よくある質問とトラブル対処</h2>
+        <details>
+          <summary>音が出ない、再生できない</summary>
+          <p>Windowsの音量とミュート、出力機器の接続を確認してください。WASAPI 排他やASIOでエラーが出たら「このファイルを標準再生」を押すと、そのファイルだけWindowsの既定の機器で再生できます。</p>
+        </details>
+        <details>
+          <summary>WASAPI 排他でエラーが出る</summary>
+          <p>ほかのアプリが機器を占有していないか、機器の排他利用が許可されているか、機器が音源の形式に対応しているかを確認してください。</p>
+        </details>
+        <details>
+          <summary>設定した機器から音が出ない</summary>
+          <p>起動時に選択済みの機器が使えないと、その起動中は標準出力に切り替わります。保存した設定は残ります。機器を接続し直して「メディア情報」で実際の出力先を確認してください。</p>
+        </details>
+        <details>
+          <summary>NASが見つからない、アドレスが変わった</summary>
+          <p>「NAS / DLNA」の「アドレスを指定して接続」にホスト名、IPアドレス、または機器情報のURLを入力します。パスを省略すると /desc/device.xml を使い、ポートも省略すると50001を使います。登録済みのNASのアドレスが変わった場合は接続エラー画面の「接続先を再指定」を選びます。</p>
+        </details>
+        <details>
+          <summary>NASの再生が途切れる</summary>
+          <p>ネットワーク接続とサーバーの共有設定を確認して「再試行」を押してください。最新の配信先を取得し、直前の再生位置への復帰を試みます。WASAPI 排他やASIOでHTTP再生するには、サーバーが範囲指定（HTTP Range）に対応し、ファイル全体のサイズを取得できる必要があります。</p>
+        </details>
+        <details>
+          <summary>再生が途中で止まる</summary>
+          <p>ウィンドウの最小化、画面のロック、スリープ、出力機器の切断で一時停止します。元の状態に戻して再生ボタンを押してください。エラー画面では「再試行」や「次のファイル」を選んでください。「閉じる」を押しても自動で次には進みません。</p>
+        </details>
+        <details>
+          <summary>ファイル一覧を開くと再生が止まる</summary>
+          <p>一覧やメディア情報を開くと一時停止します。ファイルを選ばずに一覧をキャンセルするか、メディア情報を閉じると元の状態に戻ります。同じファイルを選び直すと先頭から再生します。</p>
+        </details>
+        <details>
+          <summary>音楽のジャケットが表示されない</summary>
+          <p>音楽ファイルに画像が埋め込まれているか確認してください。PCでは同じフォルダに cover.jpg などの画像を置く方法もあります。JPEG・PNG・WebPに対応し、拡張子を除いた名前には曲のファイル名か cover、folder、front、album を使えます。DLNAではサーバーが提供する画像を使います。</p>
+        </details>
+        <details>
+          <summary>キーを押しても反応しない</summary>
+          <p>一覧やダイアログを閉じ、再生画面にフォーカスを戻してください。ヘルプなど別のウィンドウを選んでいる間は、そのウィンドウにキー入力が届きます。</p>
+        </details>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">お問い合わせ</h2>
+        <address><a href="mailto:nagu.factory7@gmail.com?subject=OtoCruise%20Windows">nagu.factory7@gmail.com</a></address>
+        <p>メールには次の情報をお書きください。</p>
+        <ul>
+          <li>WindowsのバージョンとPCの種類（x64・ARM64）</li>
+          <li>OtoCruiseのバージョン（F1で開くヘルプの左下に表示）</li>
+          <li>保存先の種類（PC・USB・NAS）、ファイル形式、音声出力モードと機器名</li>
+          <li>問題が起きるまでの操作とエラーメッセージ</li>
+        </ul>
+        <p>メディアファイルや認証情報は送らないでください。画像や診断ログを添える場合は、個人名、ファイルのパス、接続先のURLなどが含まれていないかご確認ください。</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="publisher" href="../../">NAGU Factory</a>
+      <nav aria-label="プライバシーポリシー">
+        <a href="../../privacy/otocruise-windows/">Windows版プライバシーポリシー</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

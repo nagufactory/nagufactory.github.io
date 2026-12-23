@@ -172,7 +172,7 @@ details[open] summary::after { transform: translateY(0.12rem) rotate(225deg); }
 summary:hover { color: var(--accent); }
 details p { padding: 0 0.35rem 1rem; max-width: 66rem; }
 
-.support-page { max-width: 48rem; }
+.support-page { max-width: 48rem; overflow-wrap: anywhere; }
 .support-page section { margin-block-start: 2rem; padding-block-start: 1.5rem; border-top: 1px solid var(--border); }
 .support-page h2 { font-size: clamp(1.3rem, 2.6vw, 1.75rem); }
 .support-page h3 { margin-block-start: 1.5rem; }
@@ -236,3 +236,15 @@ details p { padding: 0 0.35rem 1rem; max-width: 66rem; }
 @media (min-width: 601px) and (max-width: 900px) {
   .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+.shortcut-list {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  margin-top: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+}
+.shortcut-list > * { padding: .65rem .85rem; }
+.shortcut-list > :nth-child(n+3) { border-top: 1px solid var(--border); }
+.shortcut-list dt { font-weight: 700; color: var(--accent); }
